@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="rg" cx="50%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#6d4cff" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#1a0c4a" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#05010f"/>
+    </radialGradient>
+    <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff3cac"/>
+      <stop offset="100%" stop-color="#784ba0"/>
+    </linearGradient>
+    <linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00d9ff"/>
+      <stop offset="100%" stop-color="#3a7bd5"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="bigGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#rg)"/>
+  <!-- Orbital rings -->
+  <g opacity="0.5" stroke="#7a5cff" fill="none">
+    <ellipse cx="960" cy="540" rx="700" ry="220" stroke-width="1.2" transform="rotate(-15 960 540)"/>
+    <ellipse cx="960" cy="540" rx="560" ry="170" stroke-width="1" transform="rotate(20 960 540)" stroke="#23c8ff"/>
+    <ellipse cx="960" cy="540" rx="430" ry="130" stroke-width="0.8" transform="rotate(-30 960 540)" stroke="#ff5fa8"/>
+    <ellipse cx="960" cy="540" rx="320" ry="100" stroke-width="0.6" transform="rotate(45 960 540)" stroke="#ffffff" opacity="0.4"/>
+  </g>
+  <!-- Floating UI panels -->
+  <g filter="url(#glow)">
+    <rect x="220" y="220" width="320" height="180" rx="22" fill="#1a0f3a" fill-opacity="0.55" stroke="#7a5cff" stroke-opacity="0.6"/>
+    <rect x="240" y="240" width="180" height="14" rx="7" fill="url(#lg2)"/>
+    <rect x="240" y="266" width="220" height="10" rx="5" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="240" y="284" width="160" height="10" rx="5" fill="#ffffff" fill-opacity="0.18"/>
+    <polyline points="250,360 280,340 310,355 340,320 380,335 420,300 460,315 500,290" fill="none" stroke="url(#lg2)" stroke-width="3"/>
+    <circle cx="280" cy="340" r="4" fill="#23c8ff"/>
+    <circle cx="380" cy="335" r="4" fill="#23c8ff"/>
+    <circle cx="500" cy="290" r="4" fill="#23c8ff"/>
+  </g>
+  <g filter="url(#glow)">
+    <rect x="1380" y="640" width="340" height="200" rx="22" fill="#1a0f3a" fill-opacity="0.55" stroke="#ff5fa8" stroke-opacity="0.6"/>
+    <rect x="1400" y="660" width="100" height="14" rx="7" fill="url(#lg1)"/>
+    <rect x="1400" y="688" width="260" height="10" rx="5" fill="#ffffff" fill-opacity="0.25"/>
+    <circle cx="1450" cy="770" r="36" fill="url(#lg1)" opacity="0.85"/>
+    <circle cx="1530" cy="770" r="36" fill="url(#lg2)" opacity="0.85"/>
+    <circle cx="1610" cy="770" r="36" fill="url(#lg1)" opacity="0.85"/>
+    <circle cx="1690" cy="770" r="22" fill="#23c8ff" opacity="0.7"/>
+  </g>
+  <!-- Neural network nodes -->
+  <g opacity="0.7" filter="url(#glow)">
+    <line x1="900" y1="540" x2="600" y2="300" stroke="#7a5cff" stroke-opacity="0.5"/>
+    <line x1="900" y1="540" x2="1320" y2="780" stroke="#23c8ff" stroke-opacity="0.5"/>
+    <line x1="900" y1="540" x2="1500" y2="320" stroke="#ff5fa8" stroke-opacity="0.5"/>
+    <line x1="900" y1="540" x2="420" y2="780" stroke="#ff5fa8" stroke-opacity="0.45"/>
+    <line x1="900" y1="540" x2="1100" y2="300" stroke="#7a5cff" stroke-opacity="0.45"/>
+    <circle cx="600" cy="300" r="7" fill="#23c8ff"/>
+    <circle cx="1100" cy="300" r="7" fill="#7a5cff"/>
+    <circle cx="1500" cy="320" r="7" fill="#ff5fa8"/>
+    <circle cx="1320" cy="780" r="7" fill="#23c8ff"/>
+    <circle cx="420" cy="780" r="7" fill="#ff5fa8"/>
+  </g>
+  <!-- Center glowing orb -->
+  <g filter="url(#bigGlow)">
+    <circle cx="960" cy="540" r="140" fill="#6d4cff" opacity="0.55"/>
+  </g>
+  <circle cx="960" cy="540" r="110" fill="url(#lg1)" opacity="0.85" filter="url(#glow)"/>
+  <circle cx="960" cy="540" r="60" fill="#ffffff" opacity="0.85"/>
+  <circle cx="960" cy="540" r="26" fill="#ff3cac"/>
+  <!-- Light rays -->
+  <g opacity="0.18">
+    <polygon points="960,540 200,0 0,0" fill="#ffffff"/>
+    <polygon points="960,540 1720,0 1920,0" fill="#ffffff"/>
+    <polygon points="960,540 200,1080 0,1080" fill="#7a5cff"/>
+    <polygon points="960,540 1720,1080 1920,1080" fill="#23c8ff"/>
+  </g>
+  <!-- Particles -->
+  <g fill="#ffffff">
+    <circle cx="180" cy="180" r="2" opacity="0.9"/>
+    <circle cx="380" cy="120" r="1.5" opacity="0.7"/>
+    <circle cx="1480" cy="160" r="2" opacity="0.8"/>
+    <circle cx="1640" cy="420" r="1.8" opacity="0.65"/>
+    <circle cx="320" cy="900" r="2" opacity="0.7"/>
+    <circle cx="720" cy="980" r="1.5" opacity="0.6"/>
+    <circle cx="1280" cy="940" r="2.2" opacity="0.85"/>
+    <circle cx="1500" cy="180" r="1.7" opacity="0.7"/>
+    <circle cx="80" cy="540" r="1.5" opacity="0.55"/>
+    <circle cx="1840" cy="640" r="1.8" opacity="0.7"/>
+  </g>
+</svg>

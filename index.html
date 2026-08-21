@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LR63 — Premium AI & Ads Agency | From Small to Big Brand</title>
+<meta name="description" content="LR63 — AI agents, Google Ads, Meta Ads, Hotstar/OTT ads. We scale small brands into big brands with cinematic precision." />
+<link rel="stylesheet" href="style.css" />
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+</head>
+<body>
+
+<!-- Custom cursor -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Mouse trail canvas -->
+<canvas id="trail"></canvas>
+
+<!-- Floating background grain layer -->
+<div class="grain"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a class="brand" href="#top">
+    <img src="assets/logo.svg" alt="LR63 logo"/>
+    <span>LR63</span>
+  </a>
+  <nav class="nav-links">
+    <a href="#services" data-magnet>Services</a>
+    <a href="#scale" data-magnet>Scale</a>
+    <a href="#work" data-magnet>Work</a>
+    <a href="#process" data-magnet>Process</a>
+    <a href="#contact" class="nav-cta" data-magnet>Let&apos;s Talk</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">≡</button>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-bg" data-parallax="0.3">
+    <img src="assets/hero.svg" alt=""/>
+  </div>
+  <div class="hero-bg-grain" data-parallax="0.6"></div>
+
+  <div class="hero-content">
+    <div class="kicker reveal" data-delay="0">
+      <span class="dot"></span>
+      <span>Creative × Performance × AI</span>
+    </div>
+
+    <h1 class="hero-title">
+      <span class="line reveal-line" data-delay="1"><span>We Build Brands</span></span>
+      <span class="line gradient-text reveal-line" data-delay="2"><span>That Dominate.</span></span>
+    </h1>
+
+    <p class="hero-sub reveal" data-delay="3">
+      From <span class="rl">small idea</span> to <span class="rl">big brand</span> —
+      AI agents, Google Ads, Meta Ads & Hotstar/OTT campaigns engineered to outperform.
+    </p>
+
+    <div class="hero-cta reveal" data-delay="4">
+      <a href="#contact" class="btn btn-primary" data-magnet>
+        <span>Start Your Brand</span>
+        <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#services" class="btn btn-ghost" data-magnet>Explore Services</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat reveal" data-delay="5">
+        <div class="stat-num" data-count="120">0</div><div class="stat-plus">+</div>
+        <div class="stat-label">Brands Scaled</div>
+      </div>
+      <div class="stat reveal" data-delay="6">
+        <div class="stat-num" data-count="480">0</div><div class="stat-plus">+</div>
+        <div class="stat-label">Campaigns Launched</div>
+      </div>
+      <div class="stat reveal" data-delay="7">
+        <div class="stat-num" data-count="98">0</div><div class="stat-plus">%</div>
+        <div class="stat-label">Client Retention</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <div class="cue-line"></div>
+    <span>scroll</span>
+  </div>
+</section>
+
+<!-- MARQUEE STRIP -->
+<div class="marquee">
+  <div class="track">
+    <span>AI Agents</span><span>★</span>
+    <span>Google Ads</span><span>★</span>
+    <span>Meta Ads</span><span>★</span>
+    <span>Hotstar / OTT</span><span>★</span>
+    <span>Brand Scaling</span><span>★</span>
+    <span>Creative Strategy</span><span>★</span>
+    <span>Performance Marketing</span><span>★</span>
+    <span>AI Agents</span><span>★</span>
+    <span>Google Ads</span><span>★</span>
+    <span>Meta Ads</span><span>★</span>
+    <span>Hotstar / OTT</span><span>★</span>
+    <span>Brand Scaling</span><span>★</span>
+    <span>Creative Strategy</span><span>★</span>
+    <span>Performance Marketing</span><span>★</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-head">
+    <div class="eyebrow reveal">— Our Capabilities</div>
+    <h2 class="section-title reveal">
+      <span class="split-line"><span>Services That</span></span>
+      <span class="split-line gradient-text"><span>Move The Needle.</span></span>
+    </h2>
+    <p class="section-sub reveal">Five core disciplines — combined into one studio-grade growth engine.</p>
+  </div>
+
+  <div class="service-grid">
+    <article class="service-card reveal" data-delay="0" data-tilt>
+      <div class="service-img"><img src="assets/ai-agent.svg" alt=""/></div>
+      <div class="service-num">01</div>
+      <h3>AI Agents</h3>
+      <p>Custom built conversational & automation agents that handle leads, support and workflows — running 24/7.</p>
+      <div class="tags"><span>Chatbots</span><span>Automations</span><span>Voice AI</span></div>
+    </article>
+
+    <article class="service-card reveal" data-delay="1" data-tilt>
+      <div class="service-img"><img src="assets/google-ads.svg" alt=""/></div>
+      <div class="service-num">02</div>
+      <h3>Google Ads</h3>
+      <p>Search, Display, YouTube & Performance Max campaigns engineered for qualified traffic and measurable ROAS.</p>
+      <div class="tags"><span>Search</span><span>PMax</span><span>YouTube</span></div>
+    </article>
+
+    <article class="service-card reveal" data-delay="2" data-tilt>
+      <div class="service-img"><img src="assets/meta-ads.svg" alt=""/></div>
+      <div class="service-num">03</div>
+      <h3>Meta Ads</h3>
+      <p>Scroll-stopping creatives + targeting playbooks for Facebook & Instagram that convert attention into revenue.</p>
+      <div class="tags"><span>Reels</span><span>CAPI</span><span>Lookalikes</span></div>
+    </article>
+
+    <article class="service-card reveal" data-delay="3" data-tilt>
+      <div class="service-img"><img src="assets/hotstar.svg" alt=""/></div>
+      <div class="service-num">04</div>
+      <h3>Hotstar / OTT Ads</h3>
+      <p>Premium video inventory across Disney+ Hotstar and partner OTTs. Reach engaged, premium audiences at scale.</p>
+      <div class="tags"><span>CTV</span><span>Programmatic</span><span>CTV</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- BRAND SCALING -->
+<section class="scale" id="scale">
+  <div class="scale-bg" data-parallax="0.4">
+    <img src="assets/brand.svg" alt=""/>
+  </div>
+
+  <div class="scale-content">
+    <div class="eyebrow reveal">— Brand Transformation</div>
+    <h2 class="section-title big reveal">
+      <span class="split-line"><span>Small Brand.</span></span>
+      <span class="split-line gradient-text"><span>Massive Scale.</span></span>
+    </h2>
+    <p class="section-sub reveal">We don't just run ads. We architect identities, story systems and growth engines that turn unknown names into category leaders.</p>
+
+    <div class="transform-track">
+      <div class="transform-step from-1 reveal"><div class="ts-num">1</div><div class="ts-title">Unknown</div><div class="ts-desc">A small brand with no presence</div></div>
+      <div class="arrow reveal"></div>
+      <div class="transform-step from-2 reveal"><div class="ts-num">2</div><div class="ts-title">Visible</div><div class="ts-desc">Story-driven creative + reach</div></div>
+      <div class="arrow reveal"></div>
+      <div class="transform-step from-3 reveal"><div class="ts-num">3</div><div class="ts-title">Loved</div><div class="ts-desc">Community & retention systems</div></div>
+      <div class="arrow reveal"></div>
+      <div class="transform-step from-4 reveal"><div class="ts-num">4</div><div class="ts-title">Iconic</div><div class="ts-desc">Category leader at scale</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="work" id="work">
+  <div class="section-head">
+    <div class="eyebrow reveal">— Selected Work</div>
+    <h2 class="section-title reveal">
+      <span class="split-line"><span>Proof, Not</span></span>
+      <span class="split-line gradient-text"><span>Promises.</span></span>
+    </h2>
+  </div>
+
+  <div class="work-grid">
+    <div class="work-card big reveal" data-delay="0" data-tilt>
+      <div class="work-thumb t1">
+        <div class="work-overlay"><span>View Case</span></div>
+      </div>
+      <div class="work-meta">
+        <h4>Nova Beauty</h4>
+        <div class="work-tags">Meta Ads · Brand Identity</div>
+      </div>
+    </div>
+    <div class="work-card reveal" data-delay="1" data-tilt>
+      <div class="work-thumb t2">
+        <div class="work-overlay"><span>View Case</span></div>
+      </div>
+      <div class="work-meta">
+        <h4>SpiceRoute</h4>
+        <div class="work-tags">Google Ads · OTT</div>
+      </div>
+    </div>
+    <div class="work-card reveal" data-delay="2" data-tilt>
+      <div class="work-thumb t3">
+        <div class="work-overlay"><span>View Case</span></div>
+      </div>
+      <div class="work-meta">
+        <h4>Helio Solar</h4>
+        <div class="work-tags">Performance · AI Agent</div>
+      </div>
+    </div>
+    <div class="work-card reveal" data-delay="3" data-tilt>
+      <div class="work-thumb t4">
+        <div class="work-overlay"><span>View Case</span></div>
+      </div>
+      <div class="work-meta">
+        <h4>Velora Fashion</h4>
+        <div class="work-tags">Hotstar · Reels</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="section-head">
+    <div class="eyebrow reveal">— How We Work</div>
+    <h2 class="section-title reveal">
+      <span class="split-line"><span>A Process Built</span></span>
+      <span class="split-line gradient-text"><span>For Velocity.</span></span>
+    </h2>
+  </div>
+
+  <div class="process-grid">
+    <div class="proc-card reveal" data-delay="0">
+      <div class="proc-num">01</div>
+      <h3>Discovery</h3>
+      <p>Deep audit, market scan, audience blueprint and tailored growth roadmap.</p>
+    </div>
+    <div class="proc-card reveal" data-delay="1">
+      <div class="proc-num">02</div>
+      <h3>Strategy</h3>
+      <p>Channel mix, creative direction and tech stack selected for your specific stage.</p>
+    </div>
+    <div class="proc-card reveal" data-delay="2">
+      <div class="proc-num">03</div>
+      <h3>Launch</h3>
+      <p>Rapid deployment across AI agents, paid media, OTT and brand systems.</p>
+    </div>
+    <div class="proc-card reveal" data-delay="3">
+      <div class="proc-num">04</div>
+      <h3>Scale</h3>
+      <p>Iterative optimization, compounding wins, and category leadership.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-bg" data-parallax="0.5"></div>
+  <div class="contact-inner">
+    <div class="eyebrow reveal">— Ready?</div>
+    <h2 class="section-title big reveal">
+      <span class="split-line"><span>Let&apos;s Build Your</span></span>
+      <span class="split-line gradient-text"><span>Big Brand Story.</span></span>
+    </h2>
+
+    <form class="contact-form reveal" onsubmit="event.preventDefault(); document.getElementById('sent').classList.add('show'); this.reset();">
+      <div class="row">
+        <label><span>Your Name</span><input type="text" required placeholder="Jane Doe"/></label>
+        <label><span>Email</span><input type="email" required placeholder="hello@brand.com"/></label>
+      </div>
+      <label class="full"><span>What do you want to scale?</span>
+        <textarea rows="4" placeholder="Tell us about your brand, your goal, your ambition…"></textarea>
+      </label>
+      <button type="submit" class="btn btn-primary" data-magnet>
+        <span>Send to LR63</span>
+        <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <p id="sent" class="sent">✓ Message received — we'll reach out within 24 hours.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="foot-l"><img src="assets/logo.svg" alt=""/> <span>© 2026 LR63. All rights reserved.</span></div>
+  <div class="foot-r">
+    <a href="#" data-magnet>X</a>
+    <a href="#" data-magnet>IG</a>
+    <a href="#" data-magnet>LI</a>
+    <a href="#" data-magnet>BE</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
